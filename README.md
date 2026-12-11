@@ -18,7 +18,8 @@ Run the analysis to generate the current results and a static dashboard:
 make all
 ```
 
-The dashboard is written to `reports/dashboard.html`.
+The generated dashboard is written to `reports/dashboard.html` and is published
+to [the live GitHub Pages dashboard](https://ruqsmohammed03-rgb.github.io/healthcare-revenue-cycle-analytics/).
 
 ## Example findings
 
