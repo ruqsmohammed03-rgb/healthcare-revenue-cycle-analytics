@@ -19,7 +19,7 @@ make all
 ```
 
 The generated dashboard is written to `reports/dashboard.html` and is published
-to [the live GitHub Pages dashboard](https://ruqsmohammed03-rgb.github.io/healthcare-revenue-cycle-analytics/).
+as the [live GitHub Pages dashboard](https://ruqsmohammed03-rgb.github.io/healthcare-revenue-cycle-analytics/reports/dashboard.html).
 
 ## Example findings
 
